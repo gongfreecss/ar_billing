@@ -1,0 +1,20 @@
+{
+    "company": {
+        "name": "Your Company Name",
+        "address": "123 Sample Street, Some City, Japan",
+        "phone": "00-0000-0000",
+        "tax_id": "T123456789",
+        "bank_name": "Sample Bank",
+        "bank_account": "1234567",
+        "bank_branch": "Sample Branch"
+    },
+    "invoice": {
+        "tax_rate": 0.10,
+        "payment_terms_days": 30,
+        "line_items_per_page": 20,
+        "font_path": "C:/Users/伊藤輝明/Desktop/ar_billing/ipaexg.ttf"
+    },
+    "database": {
+        "path": "data/app.db"
+    }
+}
